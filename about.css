@@ -1,0 +1,72 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Verdana;
+}
+
+header{
+    background:#14213d;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.clubs{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:40px;
+}
+
+.card{
+    width:250px;
+    border:1px solid #ccc;
+    padding:20px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.card img{
+    width:100px;
+}
+
+table{
+    width:80%;
+    margin:30px auto;
+    border-collapse:collapse;
+}
+
+th, td{
+    border:1px solid black;
+    padding:10px;
+    text-align:center;
+}
+
+th{
+    background:#fca311;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .clubs{
+        flex-direction:column;
+        align-items:center;
+    }
+}

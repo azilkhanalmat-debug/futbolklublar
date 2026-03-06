@@ -1,0 +1,55 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+header{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+}
+
+nav a:hover{
+    color:red;
+}
+
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    justify-content:center;
+    padding:40px;
+}
+
+.gallery img{
+    width:300px;
+    transition:0.4s;
+    border-radius:10px;
+}
+
+.gallery img:hover{
+    transform:scale(1.1);
+    box-shadow:0 10px 20px rgba(0,0,0,0.5);
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:black;
+    color:white;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .gallery img{
+        width:90%;
+    }
+}

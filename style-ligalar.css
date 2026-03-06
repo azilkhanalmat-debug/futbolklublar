@@ -1,0 +1,132 @@
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    position: relative; 
+    display: inline-block; 
+    transition: 0.3s;
+}
+
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;       
+    height: 2px;
+    background: #00ffcc;
+    left: 0;
+    bottom: -5px;      
+    transition: 0.3s;  
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+footer {
+    text-align: center;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.6);
+    margin-top: 50px;
+}
+
+body {
+    background-color: #050a0e;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #a0aab4;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #fff;
+}
+
+
+.container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+    background: linear-gradient(to right, #fff, #00ffcc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.league-box {
+    background: #0d141c;
+    border: 1px solid #1a222c;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 30px;
+    transition: 0.3s;
+}
+
+.league-box:hover {
+    border-color: #00ffcc;
+}
+
+.league-name {
+    font-size: 22px;
+    margin-bottom: 20px;
+    border-left: 4px solid #00ffcc;
+    padding-left: 15px;
+}
+
+.clubs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.club-link {
+    display: block;
+    background: #16202a;
+    color: #ddd;
+    padding: 12px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    border: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.club-link:hover {
+    background: #00ffcc;
+    color: black;
+    border-color: #00ffcc;
+    transform: scale(1.05);
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    color: #555;
+    font-size: 14px;
+}

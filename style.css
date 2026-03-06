@@ -1,0 +1,319 @@
+ /* Google Font
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap'); */
+
+ {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+} 
+.hero17 {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    
+
+    animation: slideBackground 9s infinite;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: background-image 1s ease-in-out;
+}
+
+@keyframes slideBackground {
+    0%, 20% {
+        background-image: url('https://assets.realmadrid.com/is/image/realmadrid/ND-LIVERPOOL-GettyImages-2244520961?$Mobile$&fit=wrap'); 
+        width: 100%;
+    }
+    21%, 40% {
+        background-image: url('https://i2-prod.manchestereveningnews.co.uk/sport/football/article33342059.ece/ALTERNATES/s1200/0_GettyImages-2259404442.jpg');
+        width: 100%;
+    }
+    41%, 60% {
+        background-image: url('https://img.chelseafc.com/image/upload/f_auto,w_1440,c_fill,g_faces,dpr_2.0,q_90/editorial/match-reports/2025-26/Arsenal%20(A)%20PL/Chelsea_players_disappointed_after_defeat_to_Arsenal.jpg');
+        width: 100%;
+    }
+    
+    61%, 80% {
+        background-image: url('https://chelseanews.ru/uploads/posts/2026-02/psg-1.jpg'); 
+        width: 100%;
+    }
+    81%, 100% {
+        background-image: url('https://c.ndtvimg.com/2026-01/omqe9gu8_team-inter-milan-afp_625x300_05_January_26.jpg?im=FitAndFill,algorithm=dnn,width=1200,height=738'); 
+        width: 100%;
+    }
+}
+
+/* Qora parda (overlay) o'z joyida qoladi */
+.hero17::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+    z-index: 0;
+}
+
+/* Matnlar rasm tagida qolib ketmasligi uchun */
+.hero h2, .hero p, .hero button {
+    position: relative;
+    z-index: 1;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #00ffcc;
+}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    position: relative;
+    transition: 0.3s;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #00ffcc;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+nav a:hover {
+    color: #00ffcc;
+}
+
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background: url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2') no-repeat center center/cover;
+    position: relative;
+}
+
+.hero17::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    z-index: 1;
+}
+
+.hero17 h2,
+.hero17 p,
+.hero17 button {
+    position: relative;
+    z-index: 2;
+}
+
+.hero17 h2 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    animation: fadeDown 1s ease forwards;
+}
+
+.hero17 p {
+    max-width: 600px;
+    margin-bottom: 30px;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.hero17 button  {
+    padding: 12px 35px;
+    font-size: 16px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(45deg, #00ffcc, #00c3ff);
+    color: black;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.4s;
+}
+.hero-button {
+    padding: 12px 35px;
+    font-size: 16px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(45deg, #00ffcc, #00c3ff);
+    color: black;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.hero17 button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #00ffcc;
+}
+.hero-button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #00ffcc;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.8);
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+} 
+.info-section {
+    background-color: #0b1118;
+    padding: 60px 20px;
+    text-align: center;
+    border-top: 1px solid #1a222c;
+    margin-top: 50px;
+}
+
+.info-content h2 {
+    font-size: 28px;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.info-content p {
+    color: #a0aab4;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.official-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.btn-link {
+    background: linear-gradient(135deg,#00ffcc);
+    color: black;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s transform ease;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.btn-link:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.small-text a {
+    color: #4facfe;
+    text-decoration: underline;
+}
+/* 1. Galereya konteyneri */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* 2. Rasm turgan blok (qobiq) */
+.gallery-item {
+    overflow: hidden; /* Rasm ulkayganda blokdan chiqib ketmasligi uchun */
+    border-radius: 15px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* 3. Asosiy rasm stili */
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease; /* Ulkayish tezligi (0.5 sekund) */
+    display: block;
+}
+
+/* 4. SICHQONCHA BORGAN VAQTDA (HOVER) */
+.gallery-item:hover img {
+    transform: scale(1.1); /* Rasm 10% ga ulkayadi */
+    filter: brightness(1.1); /* Bir oz yorqinlashadi */
+}
+
+/* 5. Galereya sarlavhasi (ixtiyoriy) */
+.gallery-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+    color: #00ffcc;
+}
+.a1{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.a2{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.a3{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.a4{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
